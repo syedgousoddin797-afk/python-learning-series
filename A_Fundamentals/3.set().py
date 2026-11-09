@@ -54,11 +54,11 @@ s1={10,20,30}
 s2={10,20,30,40,50}
 
 #6.issubset(other_set)
-b1=s1.issubset(s2)#check if all element is present in another set or not
+b1=s1.issubset(s2)#The issubset() method returns True if all items in the set exists in the specified set, otherwise it returns False
 print(b1)
 
 #7.issuperset(other_set)
-b2=s2.issuperset(s1)#check if this set has all the element of another set
+b2=s2.issuperset(s1)#The issuperset() method returns True if all items in the specified set exists in the original set, otherwise it returns False.
 print(b2)
 
 #8.union(other_set)
