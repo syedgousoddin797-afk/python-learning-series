@@ -56,8 +56,8 @@ value = fd.get(4)
 print(value)
 
 print('--------')
-#2.setdefault(key,value)
-fd.setdefault(111)
+#2.setdefault(key,value) #->The setdefault() method returns the value of the item with the specified key.
+fd.setdefault(111)  #If the key does not exist, insert it as a new key, with the specified value, see example below, the return value will be the specified value.
 fd.setdefault(66,9000)
 print(fd)
 
