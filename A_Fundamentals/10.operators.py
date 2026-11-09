@@ -130,7 +130,8 @@ print(res2)     #'is not' checks if both obj are NOT pointing to same location
  
 print('================================================')
 
-#6.Bitwise operator-> &, |, ^, ~, <<, >>
+#6.Bitwise operator-> and &,  or |, not ~, xor ^, left shift<<, right shift >>
+#Bitwise operators are used to compare (binary) numbers
 
 a=12
 b=5
@@ -148,30 +149,4 @@ print(a<<2)#48
 print(a>>2)#3
 
 print(bin(5))#function which returns the bits for correponding
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
