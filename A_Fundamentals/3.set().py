@@ -33,18 +33,18 @@ print(es)
 print("===================================")
 
 #2.pop()
-re1=fs.pop()
+re1=fs.pop() #it remove the random element from the set 
 print(re1)
 
 #3.remove(member)
-fs.remove(49.7)
+fs.remove(49.7) # If the item to remove does not exist, remove() will raise an error.
 print(fs)
 
-#4.discard(member)
+#4.discard(member) #If the item to remove does not exist, discard() will NOT raise an error.
 fs.discard(234)
 print(fs)
 
-#5.update(other_Set)
+#5.update(other_Set) #
 fs.update(es)#adds 1 set elements into another set
 print(fs)
 
