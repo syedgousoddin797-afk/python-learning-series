@@ -88,6 +88,30 @@ print(reverse)
 
 print(l)
 
+#=================================================================================================================
+
+# Difference Between List and Tuple
+#
+# Feature          List                  Tuple
+# ------------------------------------------------
+# Syntax           []                    ()
+# Mutability       Mutable                Immutable
+# Modification     Can modify            Cannot modify
+# Add elements     append()               Not directly possible
+# Remove elements  remove()               Not directly possible
+# Performance      Comparatively slower   Comparatively faster
+# Memory           More memory            Less memory
+# Methods          More methods           Fewer methods
+#
+# List Example:
+# fruits = ["Apple", "Banana", "Mango"]
+#
+# Tuple Example:
+# fruits = ("Apple", "Banana", "Mango")
+#
+# List is used when data needs to be modified.
+# Tuple is used when data should remain fixed.
+
 
 
 
