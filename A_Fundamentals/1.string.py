@@ -129,7 +129,7 @@ print(len(word))
 
 #20. isDigit() 
 number = '1234'
-print(number.isDigit())
+print(number.isdigit())
 
 
 
